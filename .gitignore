@@ -1,0 +1,19 @@
+.venv/
+__pycache__/
+*.py[cod]
+.env
+frontend/.env
+frontend/node_modules/
+frontend/dist/
+.pytest_cache/
+.ipynb_checkpoints/
+data/raw/*
+data/interim/*
+data/processed/*
+data/features/*
+# Local datasets, forecasts, trained models, and reports are not source files.
+outputs/*
+!data/raw/.gitkeep
+!outputs/.gitkeep
+*.log
+.DS_Store

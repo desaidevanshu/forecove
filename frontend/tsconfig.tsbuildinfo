@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/forecastexplanation.test.tsx","./src/forecastexplanation.tsx","./src/forecastpanel.test.tsx","./src/forecastpanel.tsx","./src/workspacepages.test.tsx","./src/workspacepages.tsx","./src/api.ts","./src/forecastapi.test.ts","./src/forecastapi.ts","./src/main.tsx","./src/vite-env.d.ts"],"version":"5.7.3"}

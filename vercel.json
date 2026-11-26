@@ -1,0 +1,9 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "functions": {
+    "app.py": {
+      "excludeFiles": "{.venv/**,frontend/**,tests/**,scripts/**,run_pipeline.py,data/interim/**,data/processed/**,data/features/**,data/raw/{train.csv,test.csv,sku_master.csv,events_calendar.csv,inventory_stockouts.csv,sample_submission.csv},outputs/cleaned_data/demand_dna.parquet,outputs/experiments/ml_engine_v3/_checkpoints/**,outputs/experiments/ml_engine_v3/fold_predictions.parquet,outputs/experiments/ml_engine_v3/forecast_predictions.parquet}"
+    }
+  }
+}
+
